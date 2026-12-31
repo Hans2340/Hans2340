@@ -1,14 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Hans2340 pixel-art studio" width="100%">
-</p>
-
-# Hans2340
-
-**Backend by day. Pixel worlds after hours.**  
-Putrajaya, Malaysia
-
-## What I Build
-
 i use for ai for everything
 
 ## Tech Stack
@@ -31,15 +20,6 @@ i use for ai for everything
 ![GDScript](https://img.shields.io/badge/GDScript-1B2035?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1B2035?style=for-the-badge&logo=typescript&logoColor=64F5CE)
 ![Angular](https://img.shields.io/badge/Angular-1B2035?style=for-the-badge&logo=angular&logoColor=64F5CE)
-
-## Featured Projects
-
-| Project | What’s inside |
-| :--- | :--- |
-| [FinalYearProject](https://github.com/Hans2340/FinalYearProject) | A Jupyter notebook that predicts household energy consumption with Random Forest. |
-| [PokemonApp](https://github.com/Hans2340/PokemonApp) | An Angular and TypeScript app for searching and browsing Pokémon. |
-| [Go-LangWebApp](https://github.com/Hans2340/Go-LangWebApp) | A Go web app that renders a user directory with HTML templates. |
-| [household_power_consumption](https://github.com/Hans2340/household_power_consumption) | An archive of over two million power readings from a household in Sceaux, France. |
 
 ## Contribution Snake
 
