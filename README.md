@@ -9,9 +9,7 @@ Putrajaya, Malaysia
 
 ## What I Build
 
-- **SAP & Enterprise Systems** — I write ABAP backend logic and connect enterprise systems through integrations.
-- **AI Agents, Automation & ML** — I orchestrate local AI agents, automate repetitive workflows and use Python to model household energy use with Random Forest.
-- **Indie Game Dev** — I prototype small games in Godot, pairing pixel art with GDScript.
+i use for ai for everything
 
 ## Tech Stack
 
